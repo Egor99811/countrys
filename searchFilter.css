@@ -1,0 +1,62 @@
+@import url(shared/style.css);
+@import url(shared/fonts.css);
+
+.search-filter {
+    width: 100%;
+    height: 152px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-blue-950);
+}
+
+.search-filter__container {
+    padding: 48px 80px;
+}
+
+.search {
+    height: 56px;
+    width: 480px;
+    border-radius: var(--radius-5);
+    display: flex;
+    align-items: center;
+    flex-shrink: 2;
+    gap: 24px;
+    background-color: var(--color-blue-900);
+}
+
+.search__container {
+    padding-inline: 32px;
+}
+
+.search__input {
+    padding: 0;
+    border: none;
+    background-color: var(--color-blue-900);
+    color: var(--color-white);
+
+}
+
+.search__input::placeholder {
+    color: var(--color-white);
+}
+
+.search__input:focus {
+    outline: none;
+}
+
+.filter-input {
+    height: 56px;
+    width: 200px;
+    border: none;
+    border-radius: var(--radius-5);
+
+    font-family: text-preset-5-regular;
+    color: var(--color-white);
+    background-color: var(--color-blue-900);
+}
+
+.filter-input:focus {
+    outline: none;
+}

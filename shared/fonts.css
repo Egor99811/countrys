@@ -1,0 +1,20 @@
+@font-face {
+    font-family: 'text-preset-4-semibold';
+    font-weight: 600;
+    font-size: 16px;
+    src: url(/fonts/NunitoSans.ttf);
+}
+
+@font-face {
+    font-family: 'text-preset-2';
+    font-weight: 800;
+    font-size: 24px;
+    src: url(/fonts/NunitoSans.ttf);
+}
+
+@font-face {
+    font-family: 'text-preset-5-regular';
+    font-weight: 400;
+    font-size: 14px;
+    src: url(/fonts/NunitoSans.ttf);
+}
