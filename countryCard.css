@@ -1,0 +1,40 @@
+@import url(shared/style.css);
+@import url(shared/fonts.css);
+
+.country-card {
+    width: 264px;
+    height: 336px;
+    border-radius: var(--radius-5);
+    overflow: hidden;
+    background-color: var(--color-blue-900);
+}
+
+.country-card__data {
+    width: 100%;
+    height: auto;
+    padding-left: 24px;
+    padding-block: 22px 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.country-card__data-name {
+    height: 26px;
+    font-family: text-preset-3;
+    color: var(--color-white)
+}
+
+.country-card__data-description {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.country-card__data-description-row {
+    height: 16px;
+    width: 100%;
+    font-family: text-preset-5-light;
+    font-size: 14px;
+    color: var(--color-white);
+}

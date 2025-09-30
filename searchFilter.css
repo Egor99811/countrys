@@ -8,11 +8,28 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 8px;
     background-color: var(--color-blue-950);
 }
 
 .search-filter__container {
     padding: 48px 80px;
+}
+
+@media(max-width: 768px) {
+    .search-filter__container {
+        padding: 48px 40px;
+    }   
+}
+
+@media(max-width: 375px) {
+    .search-filter__container {
+        height: auto;
+        padding-inline: 16px;
+        padding-block: 24px 32px;
+        flex-wrap: wrap;
+        gap:40px;
+    }   
 }
 
 .search {

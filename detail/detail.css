@@ -1,0 +1,179 @@
+@import url(../shared/style.css);
+@import url(../shared/fonts.css);
+
+.country-info-card {
+    width: 100%;
+    height: 100vh;
+    background-color: var(--color-blue-950);
+}
+
+.country-info-card__container {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    padding: 80px;
+}
+
+@media(max-width: 768px) {
+    .country-info-card__container {
+        padding-top: 40px;
+        gap: 56px;
+    }
+}
+
+@media(max-width: 375px) {
+    .country-info-card__container {
+        padding: 40px 26px;
+    }
+}
+
+.back-button {
+    width: 136px;
+    min-height: 40px;
+    border-radius: var(--radius-2);
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    font-family: text-preset-4-light;
+    color: var(--color-white);
+    background-color: var(--color-blue-900);
+}
+
+@media(max-width: 375px) {
+    .back-button {
+        height: 32px;
+        width: 104px;
+    }
+}
+
+.country-data__flag {
+    width: 560px;
+    height: 400px;
+    border-radius: var(--radius-5);
+    display: block;
+}
+
+@media(max-width: 375px) {
+    .country-data__flag {
+        width: 320px;
+        height: 230px;
+    }
+}
+
+.all-country-data {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.country-data__container {
+    height: 400px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media(max-width: 768px) {
+    .country-data__container {
+        height: auto;
+        flex-direction: column;
+        flex-shrink: 1;
+        gap: 56px;
+    }
+    
+}
+
+.country-details__container {
+    width: 600px;
+    height: 320px;
+}
+
+@media(max-width: 768px) {
+    .country-details__container {
+        width: 570px;
+        height: auto;
+    }
+}
+
+@media(max-width: 375px) {
+    .country-details__container {
+        width: 320px;
+    }
+}
+
+.country-details__name {
+    height: 44px;
+    margin-bottom: 24px;
+    font-family: text-preset-1;
+    font-size: 32px;
+    color: var(--color-white);
+}
+
+@media(max-width: 375px) {
+    .country-details__name {
+        font-size: 24px;
+    }
+}
+
+.country-details__stats {
+    font-family: text-preset-4-light;
+    color: var(--color-white);
+    display: flex;
+    justify-content: space-between;
+}
+
+@media(max-width: 375px) {
+    .country-details__stats {
+        flex-direction: column;
+        gap: 32px;
+    }
+    
+}
+
+.country-details__subConteiner {
+    width: auto;
+    font-family: text-preset-4-light;
+    font-size: 16px;
+    line-height: 32px;
+}
+
+@media(max-width: 375px) {
+    .country-details__subConteiner {
+        font-size: 14px;
+    }
+}
+
+.country-borders__container {
+    display: flex;
+    gap: 16px;
+
+    font-family: text-preset-4-semibold;
+    font-size: 16px;
+    font-weight: 600px;
+    color: var(--color-white);
+}
+
+@media(max-width: 375px) {
+    .country-borders__container {
+        flex-wrap: wrap;
+    }
+}
+
+.country-button{
+    width: 96px;
+    height: 28px;
+    border-radius: var(--radius-2);
+    font-family: text-preset-5-light;
+    font-size: 14px;
+    color: var(--color-white);
+    background-color: var(--color-blue-900);
+}
+
+@media(max-width: 375px) {
+    .country-button {
+        font-size: 12px;
+    }
+}
