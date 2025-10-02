@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="shared/style.css">
+    <link rel="stylesheet" href="shared/fonts.css">
+    <link rel="stylesheet" href="searchFilter.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="countries.css">
+    <link rel="stylesheet" href="countryCard.css">
+    <title>Document</title>
+</head>
+<body>
+
+    <header class="header header_main">
+        Where in the world?
+        
+        <button class="theme-toggle">
+            <img src="icons/sun.png" alt="sun" />
+            <span>light Mode</span>
+        </button>
+    </header>
+    <section class="search-filter search-filter__container">
+        <form class="search search__container">
+            <label for="searchCountry">
+                <img src="icons/search.svg" alt="search" />
+            </label>
+            <input type="text" placeholder="Search for a country..." id="searchCountry" class="search__input"/>
+        </form>
+        <form>
+            <select name="filter" id="filter" class="filter-input ">
+                <option value="filter ">Filter by Region</option>
+                <option value="africa">Africa</option>
+                <option value="america">America</option>
+                <option value="asia">Asia</option>
+                <option value="europe">Europe</option>
+                <option value="oceania">Oceania</option>
+            </select>
+        </form>
+    </section>
+    <main class="countries countries__container">
+        <div class="country-card">
+            <img src="flags/flagOfGermany.png" alt="germany"  />
+            <div class="country-card__data ">
+                <span class="country-card__data-name ">Germany</span>
+                <div class="country-card__data-description ">
+                    <span class="country-card__data-description-row">
+                        <b>Population:</b> 83,800,000
+                    </span>
+                    <span class="country-card__data-description-row">
+                        <b>Region:</b> Europe
+                        
+                    </span>
+                    <span class="country-card__data-description-row">
+                        <b>Capital:</b> Berlin
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="country-card">
+            <img src="flags/flagOfUSA.png" alt="usa" />
+            <div class="country-card__data ">
+                <span class="country-card__data-name ">USA</span>
+                <div class="country-card__data-description ">
+                    <span class="country-card__data-description-row">
+                        <b>Population:</b> 323,947,000
+                    </span>
+                    <span class="country-card__data-description-row">
+                        <b>Region:</b> Americas
+                        
+                    </span>
+                    <span class="country-card__data-description-row">
+                        <b>Capital:</b>  Washington, D.C.
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="country-card">
+            <img src="flags/flagOfBrasil.png" alt="brasil" />
+            <div class="country-card__data ">
+                <span class="country-card__data-name ">brasil</span>
+                <div class="country-card__data-description ">
+                    <span class="country-card__data-description-row">
+                        <b>Population:</b> 206,135,893
+                    </span>
+                    <span class="country-card__data-description-row">
+                        <b>Region:</b> Americas
+                        
+                    </span>
+                    <span class="country-card__data-description-row">
+                        <b>Capital:</b>  Brasília
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="country-card">
+            <img src="flags/flagOfIceland.png" alt="island" />
+            <div class="country-card__data ">
+                <span class="country-card__data-name ">Island</span>
+                <div class="country-card__data-description ">
+                    <span class="country-card__data-description-row">
+                        <b>Population:</b>  334,300
+                    </span>
+                    <span class="country-card__data-description-row">
+                        <b>Region:</b> Europe
+                        
+                    </span>
+                    <span class="country-card__data-description-row">
+                        <b>Capital:</b> Reykjavík
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="country-card">
+            <img src="flags/flagOfAfganistan.png" alt="Afghanistan" />
+            <div class="country-card__data ">
+                <span class="country-card__data-name ">Afghanistan</span>
+                <div class="country-card__data-description ">
+                    <span class="country-card__data-description-row">
+                        <b>Population:</b>  27,657,145
+                    </span>
+                    <span class="country-card__data-description-row">
+                        <b>Region:</b> Asia
+                        
+                    </span>
+                    <span class="country-card__data-description-row">
+                        <b>Capital:</b> Kabul
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="country-card">
+            <img src="flags/flagOfAlandIslend.png" alt="Aland" />
+            <div class="country-card__data ">
+                <span class="country-card__data-name ">Aland Island</span>
+                <div class="country-card__data-description ">
+                    <span class="country-card__data-description-row">
+                        <b>Population:</b> 28,875
+                    </span>
+                    <span class="country-card__data-description-row">
+                        <b>Region:</b> Europe
+                        
+                    </span>
+                    <span class="country-card__data-description-row">
+                        <b>Capital:</b> Mariehamn
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="country-card">
+            <img src="flags/flagOfAlbania.png" alt="albania" />
+            <div class="country-card__data ">
+                <span class="country-card__data-name ">Albania</span>
+                <div class="country-card__data-description ">
+                    <span class="country-card__data-description-row">
+                        <b>Population:</b> 2,886,026
+                    </span>
+                    <span class="country-card__data-description-row">
+                        <b>Region:</b> Europe
+                        
+                    </span>
+                    <span class="country-card__data-description-row">
+                        <b>Capital:</b> Tirana
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="country-card">
+            <img src="flags/flagOfAlgeria.png" alt="Algeria" />
+            <div class="country-card__data ">
+                <span class="country-card__data-name ">Algeria</span>
+                <div class="country-card__data-description ">
+                    <span class="country-card__data-description-row">
+                        <b>Population:</b> 40,400,000
+                    </span>
+                    <span class="country-card__data-description-row">
+                        <b>Region:</b> Africa
+                        
+                    </span>
+                    <span class="country-card__data-description-row">
+                        <b>Capital:</b>  Algiers
+                    </span>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

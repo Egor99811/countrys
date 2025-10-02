@@ -1,0 +1,31 @@
+@import url(shared/style.css);
+@import url(shared/fonts.css);
+
+.countries {
+    width: 100%;
+    height: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 72px;
+    background-color: var(--color-blue-950);
+} 
+
+.countries__container {
+    padding-inline: 84px;
+    padding-bottom: 48px;
+}
+
+@media(max-width: 768px) {
+    .countries__container {
+        padding-bottom: 58px;
+    }
+}
+
+@media(max-width: 375px) {
+    .countries__container {
+        padding-inline: 55px;
+    }
+}

@@ -1,0 +1,50 @@
+@import url(shared/style.css);
+@import url(shared/fonts.css);
+
+.header {
+    width: 100%;
+    height: 80px;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: text-preset-2;
+    color: var(--color-white);
+    background-color: var(--color-blue-900);
+
+}
+
+.header_main {
+    padding: 0 80px;
+}
+
+@media(max-width: 768px) {
+    .header_main {
+        font-size: 14px;
+        padding: 0 40px;
+    }
+}
+
+@media(max-width: 375px) {
+    .header_main {
+        padding: 0 16px;
+    }
+}
+
+.theme-toggle {
+    width: auto;
+    height: 32px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: text-preset-4-semibold;
+    color: var(--color-white);
+    background: transparent;
+}
+
+@media(max-width: 768px) {
+    .theme-toggle {
+        font-size: 12px;
+    }
+}
